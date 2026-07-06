@@ -52,7 +52,7 @@
 
 Data Engineer specializing in large-scale ETL pipelines, data lake architectures, and cloud-native solutions on **AWS** and **Azure**. I build systems that turn raw multi-terabyte data into reliable, business-ready insights — from real-time streaming to data warehouse design.
 
-- Currently: Senior Data Engineer at **Apple** (via Payoda Tech) — Apple Maps & Apple Pay data infra
+- Currently: Data Engineer at **PepsiCo**
 - Background: FinTech (Amex), EdTech (Allen Digital), Retail, Manufacturing
 - Education: MBA in Analytics & Data Science · B.Tech in Computer Science
 - Ask me about: Spark optimization, Iceberg table design, Redshift WLM, real-time streaming
