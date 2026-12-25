@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-5%2B%20Years-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Experience-6 Years-0A66C2?style=flat-square" />
   <img src="https://img.shields.io/badge/Apache%20Spark-Big%20Data-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-Data%20Stack-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
   <img src="https://img.shields.io/badge/Snowflake-Data%20Warehouse-29B5E8?style=flat-square&logo=snowflake&logoColor=white" />
@@ -50,7 +50,7 @@
 
 ## About me
 
-Data Engineer specializing in large-scale ETL pipelines, data lake architectures, and cloud-native solutions on **AWS** and **Azure**. I build systems that turn raw multi-terabyte data into reliable, business-ready insights — from real-time streaming to data warehouse design.
+Data Engineer specializing in large-scale ETL pipelines, data lake architectures, and cloud-native solutions on **AWS** and **Azure**. I build systems that turn raw multi-terabyte data into reliable, business-ready insights - from real-time streaming to data warehouse design.
 
 - Currently: Data Engineer at **PepsiCo**
 - Background: FinTech (Amex), EdTech (Allen Digital), Retail, Manufacturing
